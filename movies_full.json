@@ -5317,6 +5317,8 @@
     "genres": "Drama",
     "imdb_score": "7.2/10",
     "meta_score": "91/100",
+    "platforms": "Netflix",
+    "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
     "director": "Brady Corbet",
     "cast": {
       "Adrien Brody": {
@@ -10958,7 +10960,7 @@
     "released": "2022-11-11",
     "duration": 151,
     "imdb_id": "tt14208870",
-    "vote_average": "7.6",
+    "vote_average": "7.5",
     "overview": "Growing up in post-World War II era Arizona, young Sammy Fabelman aspires to become a filmmaker as he reaches adolescence, but soon discovers a shattering family secret and explores how the power of films can help him see the truth.",
     "genres": "Drama",
     "imdb_score": "7.5/10",
@@ -12916,7 +12918,7 @@
     "poster_path": "https://image.tmdb.org/t/p/w1280/gZnsMbhCvhzAQlKaVpeFRHYjGyb.jpg",
     "title": "I'm Still Here",
     "released": "2024-09-19",
-    "duration": 138,
+    "duration": 137,
     "imdb_id": "tt14961016",
     "vote_average": "7.9",
     "overview": "A woman married to a former politician during the 1971 military dictatorship in Brazil is forced to reinvent herself and chart a new course for her family after a violent and arbitrary act.",
@@ -18648,6 +18650,11 @@
         "id": 3032870,
         "character": "Peter (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/w1280/53tG5NZUqWRmFU3xOh8X5y5a66g.jpg"
+      },
+      "Kayson Handshy": {
+        "id": 4137849,
+        "character": "French cafe visitor (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/w1280/rtHChxQ6eMODUfOpiZA7tE3S27W.jpg"
       }
     }
   },
@@ -19707,7 +19714,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19894,7 +19901,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
+    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -22509,7 +22516,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Don Hall", "Carlos López Estrada"],
+    "director": ["Carlos López Estrada", "Don Hall"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
@@ -24682,7 +24689,7 @@
       "Delroy Lindo": {
         "id": 18792,
         "character": "Delta Slim",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/fmnE0pLaQPrWFlRHsHWehq2L8fq.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/kLwUBBmEIdchrLqwsYzgLB2B6q5.jpg"
       },
       "Li Jun Li": {
         "id": 1321015,
@@ -26070,7 +26077,7 @@
     "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
     "imdb_score": "8.5/10",
     "meta_score": "86/100",
-    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
+    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -28916,7 +28923,7 @@
       "Padmé Hamdemir": {
         "id": 3116784,
         "character": "Jieun",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/kWXA6PfQ0PpZpoCXoeBFRciRrUw.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5sIvjnpF1Yf9u9fry4bzzjvroVU.jpg"
       },
       "Lisa Marie Trense": {
         "id": 1916396,
@@ -31677,8 +31684,8 @@
     "genres": ["Animation", "Family", "Comedy"],
     "imdb_score": "7.5/10",
     "meta_score": "83/100",
-    "platforms": "Netflix",
-    "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+    "platforms": ["BBC iPlayer", "Netflix"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png"],
     "director": ["Nick Park", "Merlin Crossingham"],
     "cast": {
       "Ben Whitehead": {
