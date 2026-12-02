@@ -449,8 +449,6 @@
     "genres": ["Comedy", "Drama"],
     "imdb_score": "7.5/10",
     "meta_score": "81/100",
-    "platforms": "Amazon Prime Video",
-    "logo_paths": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
     "director": "Cord Jefferson",
     "cast": {
       "Jeffrey Wright": {
@@ -2815,7 +2813,7 @@
       "Margot Robbie": {
         "id": 234352,
         "character": "Barbie",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/utIl43qoLn2aHBpiyp2YFOQDPPp.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/jWzN6U6gHkOSkuXfzS3P8dteJDo.jpg"
       },
       "Ryan Gosling": {
         "id": 30614,
@@ -4296,7 +4294,7 @@
       "Tenoch Huerta Mejía": {
         "id": 87265,
         "character": "Namor",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5qoAmQpcPCjf4Pd6aTZOeINGYzk.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cgHc2IeZ5ifsAhTKW4Rddh2EP9h.jpg"
       },
       "Lupita Nyong'o": {
         "id": 1267329,
@@ -8775,7 +8773,7 @@
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
+    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -13783,7 +13781,7 @@
     "released": "2025-10-01",
     "duration": 103,
     "imdb_id": "tt36491653",
-    "vote_average": "7.2",
+    "vote_average": "7.1",
     "overview": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
     "genres": ["Drama", "Thriller", "Crime", "Mystery"],
     "imdb_score": "7.4/10",
@@ -17653,7 +17651,7 @@
       "Sam Nivola": {
         "id": 3153829,
         "character": "Alexander Bernstein",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/4EL6gTYGkmrjZo7hBjDemut3m1Q.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/wsWNtIQrNCuzDDfnIyJjE95c2PK.jpg"
       },
       "Alexa Swinton": {
         "id": 2380384,
@@ -19013,7 +19011,7 @@
       "Madeleine McGraw": {
         "id": 1530558,
         "character": "Young Katie (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/8LXcAdo1TYsbrBnMxh50SzZkMLc.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/6pCrbeTe4evCfn08sOeukWs6xg9.jpg"
       },
       "Ellen Wightman": {
         "id": 3066088,
@@ -22516,7 +22514,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Carlos López Estrada", "Don Hall"],
+    "director": ["Don Hall", "Carlos López Estrada"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
@@ -23616,7 +23614,7 @@
       "Cely Farias": {
         "id": 3618755,
         "character": "Mulher no Depoimento",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/m7hSiU7anGErfHkLDZEwZndiIhs.jpg"
       },
       "Edilson Silva": {
         "id": 1723409,
@@ -24659,7 +24657,7 @@
       "Hailee Steinfeld": {
         "id": 130640,
         "character": "Mary",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
       },
       "Miles Caton": {
         "id": 4688032,
@@ -26087,7 +26085,7 @@
       "Hailee Steinfeld": {
         "id": 130640,
         "character": "Gwen Stacy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
       },
       "Oscar Isaac": {
         "id": 25072,
@@ -26622,7 +26620,7 @@
       "Denis Leary": {
         "id": 5724,
         "character": "George Stacy (archive footage) (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/tAOziVWQBnrW9eR442M6g9SQkmA.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ph4hP11V1GpiOegnSklflqdo62G.jpg"
       },
       "Andrew Garfield": {
         "id": 37625,
@@ -31686,7 +31684,7 @@
     "meta_score": "83/100",
     "platforms": ["BBC iPlayer", "Netflix"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png"],
-    "director": ["Nick Park", "Merlin Crossingham"],
+    "director": ["Merlin Crossingham", "Nick Park"],
     "cast": {
       "Ben Whitehead": {
         "id": 127155,
@@ -31806,7 +31804,7 @@
     "released": "2025-08-04",
     "duration": 128,
     "imdb_id": "tt26581740",
-    "vote_average": "7.3",
+    "vote_average": "7.2",
     "overview": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
     "genres": ["Horror", "Mystery"],
     "imdb_score": "7.4/10",
@@ -31858,7 +31856,7 @@
       "Whitmer Thomas": {
         "id": 1105322,
         "character": "Alex's Dad",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/krvcQFLwjY6kNHTLTOMCr763HRr.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ivz8rehM5WFKsUpDSULUFgPYyze.jpg"
       },
       "Callie Schuttera": {
         "id": 2438324,
@@ -34719,7 +34717,7 @@
       "Pedro Pascal": {
         "id": 1253360,
         "character": "Fink (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
       },
       "Kit Connor": {
         "id": 1538851,
