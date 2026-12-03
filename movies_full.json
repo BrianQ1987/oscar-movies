@@ -2818,7 +2818,7 @@
       "Ryan Gosling": {
         "id": 30614,
         "character": "Ken",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/k50021gkK92Lx6m99pBy6FUOvNf.jpg"
       },
       "America Ferrera": {
         "id": 59174,
@@ -12671,8 +12671,8 @@
     "genres": ["Drama", "Comedy"],
     "imdb_score": "7.9/10",
     "meta_score": "82/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Channel 4", "Plex"],
+    "logo_paths": ["/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Alexander Payne",
     "cast": {
       "Paul Giamatti": {
@@ -15474,7 +15474,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Maggie Kang", "Chris Appelhans"],
+    "director": ["Chris Appelhans", "Maggie Kang"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -16776,8 +16776,8 @@
     "genres": ["Animation", "Drama", "Family"],
     "imdb_score": "7.6/10",
     "meta_score": "82/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Amazon Prime Video", "Plex"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": ["Maïlys Vallade", "Liane-cho Han"],
     "cast": {
       "Loïse Charpentier": {
@@ -16900,7 +16900,7 @@
       "Patsy Ferran": {
         "id": 1600085,
         "character": "Fiona",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1GnM9R90XUsENcY0IEZOUryeS13.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/m2twb29so7T5cW5IVs611FhQkZl.jpg"
       },
       "Michael Cochrane": {
         "id": 30037,
@@ -17848,7 +17848,7 @@
     "released": "2025-12-19",
     "duration": 150,
     "imdb_id": "tt32916440",
-    "vote_average": "7.4",
+    "vote_average": "7.3",
     "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
     "genres": ["Drama", "Thriller"],
     "imdb_score": "7.5/10",
@@ -19712,7 +19712,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19899,7 +19899,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
+    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -21876,7 +21876,7 @@
       "Donovan Fouassier": {
         "id": 3990994,
         "character": "Son 2",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/XkbT6z9q6TBiu6Ms6YM1YES4OF.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ues5CLWW5GvEVRhNGsaXNMCMy7B.jpg"
       },
       "Wayne Brett": {
         "id": 2857701,
@@ -26075,7 +26075,7 @@
     "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
     "imdb_score": "8.5/10",
     "meta_score": "86/100",
-    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
+    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -29610,8 +29610,8 @@
         "character": "Lobby Dancer #9",
         "profile_path": "https://image.tmdb.org/t/p/w1280/DPmfcuR8fh8ROYXgdjrAjSGA0o.jpg"
       },
-      "Christine Seinicki": {
-        "id": 3318171,
+      "Christine Sienicki": {
+        "id": 3370465,
         "character": "Lobby Dancer #10",
         "profile_path": "https://image.tmdb.org/t/p/w1280/DPmfcuR8fh8ROYXgdjrAjSGA0o.jpg"
       },
@@ -31841,7 +31841,7 @@
       "Amy Madigan": {
         "id": 23882,
         "character": "Gladys",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h2jErDWMDFFJth4Y9GiVNmwZf65.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/xgtQOuPAmQZXWUO2PXetNpXm08A.jpg"
       },
       "Cary Christopher": {
         "id": 2407997,
@@ -32318,7 +32318,7 @@
       "Maddie Ziegler": {
         "id": 1483976,
         "character": "Velma",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/uYMtRyQS78el5XRLLnGBfMhVhif.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vtTtXjXdVbovbC64VxROQ6ltHU9.jpg"
       },
       "Andréa Burns": {
         "id": 1363622,
@@ -35893,7 +35893,7 @@
       "Robert Irwin": {
         "id": 1924479,
         "character": "Robert Furwin (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/eiI8GH57qpej7d7uEhsUG0kK6Ct.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/7rsU8rUJ9T8gztjvNh10rAkgaxS.jpg"
       },
       "David VanTuyle": {
         "id": 3168248,
