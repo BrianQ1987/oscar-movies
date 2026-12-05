@@ -2818,7 +2818,7 @@
       "Ryan Gosling": {
         "id": 30614,
         "character": "Ken",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/kt35s4no5elQSo4YATI2E2sX8B0.jpg"
       },
       "America Ferrera": {
         "id": 59174,
@@ -4025,8 +4025,8 @@
     "genres": ["Drama", "History"],
     "imdb_score": "7.2/10",
     "meta_score": "75/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Kenneth Branagh",
     "cast": {
       "Jude Hill": {
@@ -5098,7 +5098,7 @@
       "Ethan Hawke": {
         "id": 569,
         "character": "Lorenz Hart",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/tetqNmgcHmmtVjCag1clynK20F6.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/oojD9jSshvUT4t6AUySsBxoekHk.jpg"
       },
       "Bobby Cannavale": {
         "id": 21127,
@@ -12132,7 +12132,7 @@
       "Ethan Hawke": {
         "id": 569,
         "character": "Efficient Man",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/tetqNmgcHmmtVjCag1clynK20F6.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/oojD9jSshvUT4t6AUySsBxoekHk.jpg"
       },
       "Hugh Grant": {
         "id": 3291,
@@ -15469,7 +15469,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Chris Appelhans", "Maggie Kang"],
+    "director": ["Maggie Kang", "Chris Appelhans"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -19707,7 +19707,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19894,7 +19894,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
+    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -22509,7 +22509,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Carlos López Estrada", "Don Hall"],
+    "director": ["Don Hall", "Carlos López Estrada"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
@@ -24652,7 +24652,7 @@
       "Hailee Steinfeld": {
         "id": 130640,
         "character": "Mary",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
       },
       "Miles Caton": {
         "id": 4688032,
@@ -26070,7 +26070,7 @@
     "genres": ["Animation", "Action", "Adventure", "Science Fiction"],
     "imdb_score": "8.5/10",
     "meta_score": "86/100",
-    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
+    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -26080,7 +26080,7 @@
       "Hailee Steinfeld": {
         "id": 130640,
         "character": "Gwen Stacy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
       },
       "Oscar Isaac": {
         "id": 25072,
