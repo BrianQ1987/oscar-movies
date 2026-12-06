@@ -14,6 +14,7 @@
     "overview": "Sophie reflects on the shared joy and private melancholy of a holiday she took with her father twenty years earlier. Memories fill the gaps between camcorder footages as she tries to reconcile the father she knew with the troubled man she didn't.",
     "genres": "Drama",
     "imdb_score": "7.6/10",
+    "rt_score": "96%",
     "meta_score": "95/100",
     "platforms": ["BBC iPlayer", "Netflix", "Plex"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -1020,7 +1021,7 @@
       "Mark Eydelshteyn": {
         "id": 3051936,
         "character": "Ivan",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/6vOhsOT1bbH8oZNVo26TPSTUAyC.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1M4zBlIRCdsQtJfi9Yn6uStGtsK.jpg"
       },
       "Yura Borisov": {
         "id": 1266686,
@@ -1692,6 +1693,7 @@
     "overview": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
     "genres": ["Adventure", "Animation", "Family", "Science Fiction"],
     "imdb_score": "7.2/10",
+    "rt_score": "93%",
     "meta_score": "72/100",
     "platforms": ["Amazon Prime Video", "Plex"],
     "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -2813,6 +2815,7 @@
     "overview": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
     "genres": ["Comedy", "Adventure", "Fantasy"],
     "imdb_score": "6.8/10",
+    "rt_score": "88%",
     "meta_score": "80/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -2826,7 +2829,7 @@
       "Ryan Gosling": {
         "id": 30614,
         "character": "Ken",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/j8q84qWxDTRagA5S0O05Kjczrsh.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
       },
       "America Ferrera": {
         "id": 59174,
@@ -4291,6 +4294,7 @@
     "overview": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
     "genres": ["Action", "Adventure", "Science Fiction"],
     "imdb_score": "6.6/10",
+    "rt_score": "84%",
     "meta_score": "67/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
@@ -5234,6 +5238,7 @@
     "overview": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother.  As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
     "genres": ["Animation", "Fantasy", "Drama"],
     "imdb_score": "7.3/10",
+    "rt_score": "96%",
     "meta_score": "91/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -5326,6 +5331,7 @@
     "overview": "When an innovative modern architect flees post-war Europe, he is given the opportunity to rebuild his legacy. Set during the dawn of the modern United States (in Pennsylvania), his wife joins him, and their lives are forever changed by a demanding, wealthy patron.",
     "genres": "Drama",
     "imdb_score": "7.2/10",
+    "rt_score": "93%",
     "meta_score": "91/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -5538,6 +5544,7 @@
     "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
     "genres": ["Science Fiction", "Thriller", "Comedy"],
     "imdb_score": "7.4/10",
+    "rt_score": "87%",
     "meta_score": "72/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -5817,7 +5824,7 @@
       "Léa Drucker": {
         "id": 19360,
         "character": "Nathalie",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/tnDoNGkWGNJ7gk08zNBTMhAU1T4.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/n2AG5cA6pbEFuBn8zDd4Boj0em4.jpg"
       },
       "Igor van Dessel": {
         "id": 1553327,
@@ -5916,6 +5923,7 @@
     "overview": "As a CODA (Child of Deaf Adults), Ruby is the only hearing person in her deaf family. When the family's fishing business is threatened, Ruby finds herself torn between pursuing her love of music and her fear of abandoning her parents.",
     "genres": ["Drama", "Music", "Romance"],
     "imdb_score": "8.0/10",
+    "rt_score": "94%",
     "meta_score": "72/100",
     "platforms": "Apple TV",
     "logo_paths": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
@@ -7749,6 +7757,7 @@
     "overview": "Yusuke Kafuku, a stage actor and director, still unable, after two years, to cope with the loss of his beloved wife, accepts to direct Uncle Vanya at a theater festival in Hiroshima. There he meets Misaki, an introverted young woman, appointed to drive his car. In between rides, secrets from the past and heartfelt confessions will be unveiled.",
     "genres": "Drama",
     "imdb_score": "7.5/10",
+    "rt_score": "97%",
     "meta_score": "91/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -8672,6 +8681,7 @@
     "overview": "In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy will discover something elemental: how much they have in common.",
     "genres": ["Animation", "Comedy", "Family", "Romance"],
     "imdb_score": "7.0/10",
+    "rt_score": "73%",
     "meta_score": "58/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
@@ -8784,10 +8794,11 @@
     "overview": "Elio, a space fanatic with an active imagination, finds himself on a cosmic misadventure where he must form new bonds with eccentric alien lifeforms, navigate a crisis of intergalactic proportions and somehow discover who he is truly meant to be.",
     "genres": ["Animation", "Adventure", "Science Fiction", "Family", "Comedy"],
     "imdb_score": "6.6/10",
+    "rt_score": "83%",
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
+    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -8926,6 +8937,7 @@
     "overview": "The life story of Elvis Presley as seen through the complicated relationship with his enigmatic manager, Colonel Tom Parker.",
     "genres": ["Music", "History", "Drama"],
     "imdb_score": "7.3/10",
+    "rt_score": "77%",
     "meta_score": "64/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -10065,6 +10077,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "93%",
     "meta_score": "81/100",
+    "platforms": "Channel 4",
+    "logo_paths": "/kMT8p43W3BsXBe9mqCIPDNepser.png",
     "director": ["Daniel Scheinert", "Daniel Kwan"],
     "cast": {
       "Michelle Yeoh": {
@@ -10269,6 +10283,7 @@
     "overview": "From the 1960s to the 1980s, evangelist Jim Baker and his ambitious wife, Tammy Faye, rose from humble beginnings to build an empire based on big-time evangelical Christianity--only for the couple to fall from grace because of some all-too-human sins.",
     "genres": ["Drama", "History"],
     "imdb_score": "6.6/10",
+    "rt_score": "67%",
     "meta_score": "55/100",
     "platforms": ["Disney Plus", "Plex"],
     "logo_paths": ["/5eZ872CghnHFLB1j8grszbrx0dx.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -10556,6 +10571,7 @@
     "overview": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
     "genres": ["Action", "Drama"],
     "imdb_score": "7.6/10",
+    "rt_score": "82%",
     "meta_score": "68/100",
     "platforms": "Apple TV",
     "logo_paths": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
@@ -11416,6 +11432,7 @@
     "overview": "Recounted mostly through animation to protect his identity, Amin looks back over his past as a child refugee from Afghanistan as he grapples with a secret he’s kept hidden for 20 years.",
     "genres": ["Documentary", "Animation"],
     "imdb_score": "7.9/10",
+    "rt_score": "98%",
     "meta_score": "91/100",
     "platforms": ["Disney Plus", "Plex"],
     "logo_paths": ["/5eZ872CghnHFLB1j8grszbrx0dx.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -11563,6 +11580,7 @@
     "overview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
     "genres": ["Adventure", "Animation", "Family", "Fantasy"],
     "imdb_score": "7.8/10",
+    "rt_score": "97%",
     "meta_score": "87/100",
     "director": "Gints Zilbalodis",
     "cast": []
@@ -11860,6 +11878,7 @@
     "overview": "Struggling to survive in post-WWI Copenhagen, a newly unemployed and pregnant young woman is taken in by a charismatic elder to help run an underground adoption agency. The two form an unexpected bond, until a sudden discovery changes everything.",
     "genres": ["Drama", "History"],
     "imdb_score": "7.5/10",
+    "rt_score": "93%",
     "meta_score": "82/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -12087,6 +12106,7 @@
     "overview": "World-famous detective Benoit Blanc heads to Greece to peel back the layers of a mystery surrounding a tech billionaire and his eclectic crew of friends.",
     "genres": ["Comedy", "Crime", "Mystery"],
     "imdb_score": "7.1/10",
+    "rt_score": "91%",
     "meta_score": "81/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -12492,6 +12512,7 @@
     "overview": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
     "genres": ["Drama", "Romance"],
     "imdb_score": "7.8/10",
+    "rt_score": "86%",
     "meta_score": "84/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -12689,6 +12710,7 @@
     "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
     "genres": ["Drama", "Comedy"],
     "imdb_score": "7.9/10",
+    "rt_score": "97%",
     "meta_score": "82/100",
     "platforms": ["Channel 4", "Plex"],
     "logo_paths": ["/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -13456,6 +13478,7 @@
     "overview": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who’ve long been running a successful operation by all accounts, aren’t sure how to feel when Anxiety shows up. And it looks like she’s not alone.",
     "genres": ["Animation", "Adventure", "Comedy", "Family"],
     "imdb_score": "7.5/10",
+    "rt_score": "91%",
     "meta_score": "73/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
@@ -13638,6 +13661,7 @@
     "overview": "Longing for a brighter future, two Senegalese teenagers embark on a journey from West Africa to Italy. However, between their dreams and reality lies a labyrinth of checkpoints, the Sahara Desert, and the vast waters of the Mediterranean.",
     "genres": ["Adventure", "Drama"],
     "imdb_score": "7.6/10",
+    "rt_score": "96%",
     "meta_score": "79/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -13805,6 +13829,7 @@
     "overview": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
     "genres": ["Drama", "Thriller", "Crime", "Mystery"],
     "imdb_score": "7.4/10",
+    "rt_score": "98%",
     "meta_score": "91/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -13947,6 +13972,7 @@
     "overview": "When oil is discovered in 1920s Oklahoma under Osage Nation land, the Osage people are murdered one by one—until the FBI steps in to unravel the mystery.",
     "genres": ["Crime", "History", "Drama"],
     "imdb_score": "7.5/10",
+    "rt_score": "93%",
     "meta_score": "89/100",
     "platforms": "Apple TV",
     "logo_paths": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
@@ -15492,10 +15518,11 @@
     "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
     "genres": ["Fantasy", "Music", "Comedy", "Animation"],
     "imdb_score": "7.4/10",
+    "rt_score": "92%",
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Chris Appelhans", "Maggie Kang"],
+    "director": ["Maggie Kang", "Chris Appelhans"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -16870,6 +16897,7 @@
     "overview": "London, 1953. Mr. Williams, a veteran civil servant, is an important cog within the city's bureaucracy as it struggles to rebuild in the aftermath of World War II. Buried under paperwork at the office and lonely at home, his life has long felt empty and meaningless. Then a devastating medical diagnosis forces him to take stock, and to try and grasp some fulfilment before it passes permanently beyond reach.",
     "genres": "Drama",
     "imdb_score": "7.2/10",
+    "rt_score": "96%",
     "meta_score": "81/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -17765,9 +17793,10 @@
     "overview": "Marcel is an adorable one-inch-tall shell who ekes out a colorful existence with his grandmother Connie and their pet lint, Alan. Once part of a sprawling community of shells, they now live alone as the sole survivors of a mysterious tragedy. When a documentarian discovers them amongst the clutter of his Airbnb, his resulting short film brings Marcel millions of passionate fans, as well as unprecedented dangers and a new hope at finding his long-lost family.",
     "genres": ["Animation", "Comedy", "Drama", "Family", "Fantasy"],
     "imdb_score": "7.6/10",
+    "rt_score": "98%",
     "meta_score": "80/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Dean Fleischer Camp",
     "cast": {
       "Jenny Slate": {
@@ -17873,10 +17902,11 @@
     "released": "2025-12-19",
     "duration": 150,
     "imdb_id": "tt32916440",
-    "vote_average": "7.3",
+    "vote_average": "7.4",
     "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
     "genres": ["Drama", "Thriller"],
     "imdb_score": "7.5/10",
+    "rt_score": "93%",
     "meta_score": "89/100",
     "platforms": ["Amazon Prime Video", "Plex"],
     "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -18678,7 +18708,7 @@
       "Kayson Handshy": {
         "id": 4137849,
         "character": "French cafe visitor (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/rtHChxQ6eMODUfOpiZA7tE3S27W.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cuBTh6fUSAPgx2l8XH6jwrGY0A6.jpg"
       }
     }
   },
@@ -19446,6 +19476,7 @@
     "overview": "An ambitious carnival man with a talent for manipulating people with a few well-chosen words hooks up with a female psychologist who is even more dangerous than he is.",
     "genres": ["Crime", "Drama", "Thriller"],
     "imdb_score": "7.0/10",
+    "rt_score": "80%",
     "meta_score": "70/100",
     "platforms": ["Disney Plus", "Plex"],
     "logo_paths": ["/5eZ872CghnHFLB1j8grszbrx0dx.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -19742,7 +19773,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19926,10 +19957,11 @@
     "overview": "Athlete Diana Nyad sets out at 60 to achieve a nearly impossible lifelong dream: to swim from Cuba to Florida across more than 100 miles of open ocean.",
     "genres": ["Drama", "History"],
     "imdb_score": "7.1/10",
+    "rt_score": "85%",
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
+    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -21114,6 +21146,7 @@
     "overview": "Two unmarried women who have become pregnant by accident and are about to give birth meet in a hospital room: Janis, in her late-thirties, unrepentant and happy; Ana, a teenager, remorseful and frightened.",
     "genres": "Drama",
     "imdb_score": "7.1/10",
+    "rt_score": "96%",
     "meta_score": "88/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -21286,6 +21319,7 @@
     "overview": "After decades apart, childhood friends Nora and Hae Sung are reunited in New York for one fateful weekend as they confront notions of destiny, love, and the choices that make a life.",
     "genres": ["Drama", "Romance"],
     "imdb_score": "7.8/10",
+    "rt_score": "95%",
     "meta_score": "94/100",
     "platforms": "BBC iPlayer",
     "logo_paths": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
@@ -21438,6 +21472,7 @@
     "overview": "Hirayama is content with his life as a toilet cleaner in Tokyo. Outside of his structured routine, he cherishes music on cassette tapes, books, and taking photos of trees. Through unexpected encounters, he reflects on finding beauty in the world.",
     "genres": "Drama",
     "imdb_score": "7.9/10",
+    "rt_score": "96%",
     "meta_score": "80/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -21684,7 +21719,7 @@
       "Mark Ruffalo": {
         "id": 103,
         "character": "Duncan Wedderburn",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
       },
       "Willem Dafoe": {
         "id": 5293,
@@ -22204,7 +22239,7 @@
       "Salma Hayek Pinault": {
         "id": 3136,
         "character": "Kitty Softpaws (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3j8MpAjyopkAc8mbNiDeXyqBmcS.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1qfYF7NGRObmeKR7IVXUFVIC0CN.jpg"
       },
       "Harvey Guillén": {
         "id": 210172,
@@ -22358,6 +22393,7 @@
     "overview": "A quiet, neglected girl is sent away from her dysfunctional family to live with relatives for the summer. She blossoms in their care, but in this house where there are meant to be no secrets, she discovers one.",
     "genres": "Drama",
     "imdb_score": "7.7/10",
+    "rt_score": "97%",
     "meta_score": "89/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -23838,6 +23874,7 @@
     "overview": "Investigating judge Iman grapples with paranoia amid political unrest in Tehran. When his gun vanishes, he suspects his wife and daughters, imposing draconian measures that strain family ties as societal rules crumble.",
     "genres": ["Drama", "Thriller", "Crime"],
     "imdb_score": "7.5/10",
+    "rt_score": "97%",
     "meta_score": "84/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -24298,6 +24335,7 @@
     "overview": "During the 1972 Munich Olympics, a hostage crisis pushes legendary TV executive Roone Arledge to thrust an untested sports producer, Geoff Mason, into the spotlight of breaking news coverage.",
     "genres": ["Thriller", "Drama", "History"],
     "imdb_score": "7.1/10",
+    "rt_score": "92%",
     "meta_score": "76/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -24700,7 +24738,7 @@
       "Hailee Steinfeld": {
         "id": 130640,
         "character": "Mary",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
       },
       "Miles Caton": {
         "id": 4688032,
@@ -25004,6 +25042,7 @@
     "overview": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there.",
     "genres": ["Drama", "Thriller"],
     "imdb_score": "7.0/10",
+    "rt_score": "90%",
     "meta_score": "84/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -25907,6 +25946,7 @@
     "overview": "During her Christmas holidays with the royal family at the Sandringham estate in Norfolk, England, Diana decides to leave her marriage to Prince Charles.",
     "genres": "Drama",
     "imdb_score": "6.5/10",
+    "rt_score": "83%",
     "meta_score": "76/100",
     "platforms": ["Channel 4", "Plex"],
     "logo_paths": ["/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -26121,7 +26161,7 @@
     "imdb_score": "8.5/10",
     "rt_score": "95%",
     "meta_score": "86/100",
-    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
+    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -26131,7 +26171,7 @@
       "Hailee Steinfeld": {
         "id": 130640,
         "character": "Gwen Stacy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
       },
       "Oscar Isaac": {
         "id": 25072,
@@ -26146,7 +26186,7 @@
       "Luna Lauren Vélez": {
         "id": 141610,
         "character": "Rio Morales (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/98BvmTJCZHx0jPv0oNcv04Jkmfb.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/sMCBQuPULvbTg7NN5qKGtbqIori.jpg"
       },
       "Jake Johnson": {
         "id": 543505,
@@ -26186,7 +26226,7 @@
       "Mahershala Ali": {
         "id": 932967,
         "character": "Uncle Aaron (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/e7zaU0PJZAddCQnL2T7Bs4nq107.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
       },
       "Amandla Stenberg": {
         "id": 561869,
@@ -26690,6 +26730,7 @@
     "overview": "A fading celebrity decides to use a black market drug, a cell-replicating substance that temporarily creates a younger, better version of herself.",
     "genres": ["Horror", "Science Fiction"],
     "imdb_score": "7.2/10",
+    "rt_score": "89%",
     "meta_score": "78/100",
     "platforms": ["BBC iPlayer", "Paramount Plus"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/pkx3klJlwW5JdtaulvDx6hDNtch.png"],
@@ -29745,6 +29786,7 @@
     "overview": "A West Texas single mother wins the lottery and squanders it just as fast, leaving behind a world of heartbreak. Years later, with her charm running out and nowhere to go, she fights to rebuild her life and find redemption.",
     "genres": "Drama",
     "imdb_score": "7.1/10",
+    "rt_score": "93%",
     "meta_score": "84/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -30378,6 +30420,7 @@
     "overview": "A logger leads a life of quiet grace as he experiences love and loss during an era of monumental change in early 20th-century America.",
     "genres": "Drama",
     "imdb_score": "7.5/10",
+    "rt_score": "93%",
     "meta_score": "88/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -31323,6 +31366,7 @@
     "overview": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist – when she gets too excited, she transforms into a giant red panda.",
     "genres": ["Animation", "Family", "Comedy", "Fantasy"],
     "imdb_score": "6.9/10",
+    "rt_score": "95%",
     "meta_score": "83/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
@@ -31731,13 +31775,13 @@
     "imdb_id": "tt17163970",
     "vote_average": "7.4",
     "overview": "Gromit’s concern that Wallace is becoming too dependent on his inventions proves justified, when Wallace invents a “smart” gnome that seems to develop a mind of its own. When it emerges that a vengeful figure from the past might be masterminding things, it falls to Gromit to battle sinister forces and save his master… or Wallace may never be able to invent again!",
-    "genres": ["Animation", "Family", "Comedy"],
+    "genres": ["Animation", "Family", "Comedy", "Science Fiction"],
     "imdb_score": "7.5/10",
     "rt_score": "100%",
     "meta_score": "83/100",
     "platforms": ["BBC iPlayer", "Netflix"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png"],
-    "director": ["Merlin Crossingham", "Nick Park"],
+    "director": ["Nick Park", "Merlin Crossingham"],
     "cast": {
       "Ben Whitehead": {
         "id": 127155,
@@ -31861,6 +31905,7 @@
     "overview": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
     "genres": ["Horror", "Mystery"],
     "imdb_score": "7.4/10",
+    "rt_score": "93%",
     "meta_score": "81/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -32718,7 +32763,7 @@
       "Samantha Morton": {
         "id": 2206,
         "character": "Mary",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/8fSho8lcSQ2Q1GuIVpjaxSWRzcv.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/kHSfnDFbfeKah823y0Gr14lbt31.jpg"
       },
       "Sathya Sridharan": {
         "id": 1377031,
@@ -32772,6 +32817,7 @@
     "overview": "In the land of Oz, ostracized and misunderstood green-skinned Elphaba is forced to share a room with the popular aristocrat Glinda at Shiz University, and the two's unlikely friendship is tested as they begin to fulfill their respective destinies as Glinda the Good and the Wicked Witch of the West.",
     "genres": ["Drama", "Romance", "Fantasy"],
     "imdb_score": "7.3/10",
+    "rt_score": "88%",
     "meta_score": "73/100",
     "platforms": ["Netflix", "ITVX"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/nIViE3wOPV5Jyv45T7hetHyG6iS.png"],
