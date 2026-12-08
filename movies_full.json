@@ -753,7 +753,7 @@
       "Sandra Hüller": {
         "id": 7152,
         "character": "Sandra Voyter",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
       },
       "Swann Arlaud": {
         "id": 145120,
@@ -2817,8 +2817,8 @@
     "imdb_score": "6.8/10",
     "rt_score": "88%",
     "meta_score": "80/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["ITVX", "Plex"],
+    "logo_paths": ["/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Greta Gerwig",
     "cast": {
       "Margot Robbie": {
@@ -6453,7 +6453,7 @@
       "Monica Barbaro": {
         "id": 1525043,
         "character": "Joan Baez",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5vwytS9o5t8EINBGOGx677iowQi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
       },
       "Scoot McNairy": {
         "id": 59233,
@@ -10990,7 +10990,7 @@
     "released": "2022-11-11",
     "duration": 151,
     "imdb_id": "tt14208870",
-    "vote_average": "7.5",
+    "vote_average": "7.6",
     "overview": "Growing up in post-World War II era Arizona, young Sammy Fabelman aspires to become a filmmaker as he reaches adolescence, but soon discovers a shattering family secret and explores how the power of films can help him see the truth.",
     "genres": "Drama",
     "imdb_score": "7.5/10",
@@ -11012,7 +11012,7 @@
       },
       "Seth Rogen": {
         "id": 19274,
-        "character": "Benny Loewy",
+        "character": "Bennie Loewy",
         "profile_path": "https://image.tmdb.org/t/p/w1280/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
       },
       "Gabriel LaBelle": {
@@ -11209,211 +11209,6 @@
         "id": 2978386,
         "character": "Bennie the Monkey",
         "profile_path": "https://image.tmdb.org/t/p/w1280/aRNtzlLpct7ivWeqMDhIeXPoORF.jpg"
-      },
-      "Art Bonilla": {
-        "id": 61222,
-        "character": "Taxi Driver (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5jsIpHLyPGC6i1tQXr9zKitJpiT.jpg"
-      },
-      "Meredith VanCuyk": {
-        "id": 3690406,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/o9mJGj5ti3Mmcu7vi5euwocW3kJ.jpg"
-      },
-      "Vera Myers": {
-        "id": 3690409,
-        "character": "Senior Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/ldTGKqT2hWXuWCJMfyn8uv4UHhP.jpg"
-      },
-      "Cody Mitchell Key": {
-        "id": 4328904,
-        "character": "Boy Scout (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yYqO44pSaMVAQHxudYXOhRxDG5Q.jpg"
-      },
-      "Caroline Anna-Kaye Green": {
-        "id": 3531003,
-        "character": "Senior Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Rob Shiells": {
-        "id": 3218693,
-        "character": "Chad's Posse (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Julyah Rose": {
-        "id": 2317698,
-        "character": "Theater Goer (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/fTGFFH7VyeH1hhaiISiyqngcmvv.jpg"
-      },
-      "Jonathan Moorwood": {
-        "id": 2537948,
-        "character": "Chad's Posse (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Ari Davis": {
-        "id": 582821,
-        "character": "Theatre Patron (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/xFmkwuPZO5pBfBwPNZ7eDRVHfHv.jpg"
-      },
-      "Jared Becker": {
-        "id": 3717606,
-        "character": "Lead Guitarist (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/rvxO7azfi4p2C5yYs3GTLvw0tMg.jpg"
-      },
-      "Kendal Evans": {
-        "id": 3717617,
-        "character": "Balloon Girl (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pSbWrkFEF6wC9YMapDXUiTXr1R7.jpg"
-      },
-      "Trang Vo": {
-        "id": 2567641,
-        "character": "High School Friend (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/kiqHB4ZLR2H9Wra7Rk7IpyhGTdl.jpg"
-      },
-      "Alejandro Fuenzalida": {
-        "id": 2903967,
-        "character": "Boy Scout (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/xz2rkpWrC6tBL0LKXmybqsBoqWi.jpg"
-      },
-      "Orion Hunter": {
-        "id": 3778119,
-        "character": "Boy Scout (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Samantha Rose Gomez": {
-        "id": 3778120,
-        "character": "Boy Scout Sibling (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/z4Ajk2LNzC6RIbOs6VyKF9k5Acm.jpg"
-      },
-      "Taylor Stone": {
-        "id": 2996837,
-        "character": "Senior Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1duUN3uzx6FBUd0Y4BYqNINS6j8.jpg"
-      },
-      "Sarah Hamilton": {
-        "id": 3778125,
-        "character": "Senior Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Paige Locke": {
-        "id": 2581752,
-        "character": "Cheerleader (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/6IzyZwO0MmzrjY1GQpNJGYdmQH6.jpg"
-      },
-      "Marissa McBride": {
-        "id": 3778130,
-        "character": "Senior Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Malachi Mickelonis": {
-        "id": 4274457,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/lW6L7gRRDZvd3IDfTvXPDlCKv0v.jpg"
-      },
-      "Max David Weinberg": {
-        "id": 4568468,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/kIqkhLCNM8z2EZIiOXF5cA4GOvD.jpg"
-      },
-      "Cameron Hennings": {
-        "id": 2949645,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/AfMAmb3zntvnamSKZ9GXVGghSpK.jpg"
-      },
-      "Nicole Alicia Xavier": {
-        "id": 4730393,
-        "character": "Sammy’s Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/uPgltKa0BdVyM9uFFPwGno0hs3I.jpg"
-      },
-      "Nikolai Bazan": {
-        "id": 5461874,
-        "character": "Boy Scout (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Nicco Caruso": {
-        "id": 5461875,
-        "character": "Prom Date (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Colt Carville": {
-        "id": 3523617,
-        "character": "Boy Scout (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Ure Egbuho": {
-        "id": 4057794,
-        "character": "Theater Patron (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "April Elize": {
-        "id": 5461881,
-        "character": "Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Seth Fuentes": {
-        "id": 3589209,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/krV3SmbPecCRc6NVqFx1TOJdw40.jpg"
-      },
-      "Andrew Goodman": {
-        "id": 5461891,
-        "character": "Pedestrian/Theater Patron (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Phoebe Grant": {
-        "id": 5461892,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Cat Heinen": {
-        "id": 3855737,
-        "character": "High School Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Jake Kidwell": {
-        "id": 1984344,
-        "character": "Volleyball Player (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/u6TwVRx4ZbGGzmdHjVPJy2bAeIw.jpg"
-      },
-      "Julian Lerma": {
-        "id": 2812343,
-        "character": "Boy Scout in Theater (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9RVZQjzCiiHYx2lqlmH6E7hg3VN.jpg"
-      },
-      "Cody Miller": {
-        "id": 3534965,
-        "character": "Chad's Teammate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Nick W. Nicholson": {
-        "id": 1429470,
-        "character": "Teacher (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Molly Renze": {
-        "id": 5208315,
-        "character": "Driver (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Paige Robberstad": {
-        "id": 5461916,
-        "character": "Cheerleader (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Brandon Keith Rogers": {
-        "id": 4541764,
-        "character": "Senior Class Member (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Lucy Schmidt": {
-        "id": 5461918,
-        "character": "Sammy's Classmate (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
-      },
-      "Nicole Singh": {
-        "id": 4532472,
-        "character": "Student (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/h7llKkqkkJtJrTOaDLuVeUYDQ7I.jpg"
       }
     }
   },
@@ -15522,7 +15317,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Maggie Kang", "Chris Appelhans"],
+    "director": ["Chris Appelhans", "Maggie Kang"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -19773,7 +19568,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19961,7 +19756,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
+    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -22818,7 +22613,7 @@
     "released": "2023-12-06",
     "duration": 102,
     "imdb_id": "tt13429870",
-    "vote_average": "7.9",
+    "vote_average": "8",
     "overview": "A lonely dog's friendship with his robot companion takes a sad turn when an unexpected malfunction forces him to abandon Robot at the beach. Will Dog ever meet Robot again?",
     "genres": ["Animation", "Drama", "Comedy", "Science Fiction"],
     "imdb_score": "7.6/10",
@@ -23976,7 +23771,7 @@
       "Elle Fanning": {
         "id": 18050,
         "character": "Rachel Kemp",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/ucC5faqfEYVhoC25M6Hi3znZmab.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
       },
       "Anders Danielsen Lie": {
         "id": 71610,
@@ -25519,7 +25314,7 @@
       "Noelia Campo": {
         "id": 1811875,
         "character": "Bimba Cornah de Storm",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/kp1leN32tcyEyeXR12zfKVM2vnX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/2e853FDVSIso600RqAMunPxiZjq.jpg"
       },
       "Juan Carlos Alcayaga González": {
         "id": 4828745,
@@ -26161,7 +25956,7 @@
     "imdb_score": "8.5/10",
     "rt_score": "95%",
     "meta_score": "86/100",
-    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
+    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -30013,7 +29808,7 @@
       "Monica Barbaro": {
         "id": 1525043,
         "character": "Lt. Natasha 'Phoenix' Trace",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5vwytS9o5t8EINBGOGx677iowQi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
       },
       "Lewis Pullman": {
         "id": 1700685,
@@ -34819,7 +34614,7 @@
       "Pedro Pascal": {
         "id": 1253360,
         "character": "Fink (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
       },
       "Kit Connor": {
         "id": 1538851,
@@ -35361,7 +35156,7 @@
       "Sandra Hüller": {
         "id": 7152,
         "character": "Hedwig Höss",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
       },
       "Johann Karthaus": {
         "id": 4072267,
