@@ -8798,7 +8798,7 @@
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
+    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -15309,7 +15309,7 @@
     "released": "2025-06-20",
     "duration": 96,
     "imdb_id": "tt14205554",
-    "vote_average": "8",
+    "vote_average": "7.9",
     "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
     "genres": ["Fantasy", "Music", "Comedy", "Animation"],
     "imdb_score": "7.4/10",
@@ -17715,7 +17715,7 @@
       "Gwyneth Paltrow": {
         "id": 12052,
         "character": "Kay Stone",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/ylN4A7fnnNXvHURENl5sQI8Jbib.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
       },
       "Odessa A'zion": {
         "id": 1972166,
@@ -21243,7 +21243,7 @@
       "Chase Sui Wonders": {
         "id": 2420169,
         "character": "Girl (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/xfkTa3vsB6VzQFXj7k7yWysl9C2.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/fGMfx3RZIpwDLRZAFodzsl7XPL7.jpg"
       },
       "Isaac Powell": {
         "id": 2564137,
@@ -31576,7 +31576,7 @@
     "meta_score": "83/100",
     "platforms": ["BBC iPlayer", "Netflix"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png"],
-    "director": ["Nick Park", "Merlin Crossingham"],
+    "director": ["Merlin Crossingham", "Nick Park"],
     "cast": {
       "Ben Whitehead": {
         "id": 127155,
