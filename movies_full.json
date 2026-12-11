@@ -1204,7 +1204,7 @@
       "Sebastian Stan": {
         "id": 60898,
         "character": "Donald Trump",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/v20RLWst39klatsqUgSrwHxhwee.jpg"
       },
       "Jeremy Strong": {
         "id": 239271,
@@ -1674,7 +1674,7 @@
       "Emily Mitchell": {
         "id": 3543561,
         "character": "Ivanka Trump (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/A6gzXB5KbLwnrMH07lX3i43Lahs.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ehxuJhPwCo0M84SdD6k6cYsKFfs.jpg"
       }
     }
   },
@@ -5209,7 +5209,7 @@
       "Ian Dillon": {
         "id": 5231296,
         "character": "Elizabeth’s Mothers Friend (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dVU7SNc6dgStTVdtbPLQncWxsyZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/wAomisp4Sk8X3JcI6SecNWd5h86.jpg"
       },
       "Brian Briggs": {
         "id": 4325267,
@@ -7083,7 +7083,7 @@
       "Cate Blanchett": {
         "id": 112,
         "character": "Brie Evantee",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
       },
       "Rob Morgan": {
         "id": 1281250,
@@ -7952,8 +7952,8 @@
     "imdb_score": "8.0/10",
     "rt_score": "83%",
     "meta_score": "74/100",
-    "platforms": ["ITVX", "Plex"],
-    "logo_paths": ["/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": "Plex",
+    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
     "director": "Denis Villeneuve",
     "cast": {
       "Timothée Chalamet": {
@@ -12153,7 +12153,7 @@
       "Cate Blanchett": {
         "id": 112,
         "character": "Spazzatura (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
       },
       "Tim Blake Nelson": {
         "id": 1462,
@@ -12316,7 +12316,7 @@
       "Jessie Buckley": {
         "id": 1498158,
         "character": "Agnes",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/qbz9175DERSqsCQeYWGJWwqb38z.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/uyi0mJEN3a8FzT5Tdpzy35ESACf.jpg"
       },
       "Paul Mescal": {
         "id": 2326151,
@@ -13620,7 +13620,7 @@
     "released": "2025-10-01",
     "duration": 103,
     "imdb_id": "tt36491653",
-    "vote_average": "7.1",
+    "vote_average": "7.2",
     "overview": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
     "genres": ["Drama", "Thriller", "Crime", "Mystery"],
     "imdb_score": "7.4/10",
@@ -16909,7 +16909,7 @@
       "Jessie Buckley": {
         "id": 1498158,
         "character": "Young Leda Caruso",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/qbz9175DERSqsCQeYWGJWwqb38z.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/uyi0mJEN3a8FzT5Tdpzy35ESACf.jpg"
       },
       "Dakota Johnson": {
         "id": 118545,
@@ -19285,7 +19285,7 @@
       "Cate Blanchett": {
         "id": 112,
         "character": "Dr. Lilith Ritter",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
       },
       "Toni Collette": {
         "id": 3051,
@@ -22190,8 +22190,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "97%",
     "meta_score": "89/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Channel 4", "Plex"],
+    "logo_paths": ["/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Colm Bairéad",
     "cast": {
       "Carrie Crowley": {
@@ -24543,7 +24543,7 @@
       "Jack O'Connell": {
         "id": 85065,
         "character": "Remmick",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
       },
       "Wunmi Mosaku": {
         "id": 134774,
@@ -27156,7 +27156,7 @@
       "Cate Blanchett": {
         "id": 112,
         "character": "Lydia Tár",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
       },
       "Nina Hoss": {
         "id": 681,
@@ -29605,7 +29605,7 @@
       "Owen Teague": {
         "id": 1586047,
         "character": "James",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/tgCkGE0LIggyjMmgSwHhpZAkfJs.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/6g76uVsoLNRRrumIlTM7BxXGkft.jpg"
       },
       "Allison Janney": {
         "id": 19,
@@ -34792,7 +34792,7 @@
       "Jessie Buckley": {
         "id": 1498158,
         "character": "Mariche",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/qbz9175DERSqsCQeYWGJWwqb38z.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/uyi0mJEN3a8FzT5Tdpzy35ESACf.jpg"
       },
       "Judith Ivey": {
         "id": 19239,
@@ -34837,7 +34837,7 @@
       "Emily Mitchell": {
         "id": 3543561,
         "character": "Miep",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/A6gzXB5KbLwnrMH07lX3i43Lahs.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ehxuJhPwCo0M84SdD6k6cYsKFfs.jpg"
       },
       "Kira Guloien": {
         "id": 2512529,
@@ -35576,7 +35576,7 @@
         "character": "Truffler (voice)",
         "profile_path": "https://image.tmdb.org/t/p/w1280/tcozyaTgAa8rRmzc5qeht0loni6.jpg"
       },
-      "Roman Reigns": {
+      "Joe Anoa'i": {
         "id": 1170011,
         "character": "Zebro Zebraxton (voice)",
         "profile_path": "https://image.tmdb.org/t/p/w1280/6BKc77eAUBQdL9MmgBorBc4SMdE.jpg"
