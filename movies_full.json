@@ -2829,7 +2829,7 @@
       "Ryan Gosling": {
         "id": 30614,
         "character": "Ken",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/j8q84qWxDTRagA5S0O05Kjczrsh.jpg"
       },
       "America Ferrera": {
         "id": 59174,
@@ -9418,11 +9418,6 @@
         "character": "Pentecostal Singer",
         "profile_path": "https://image.tmdb.org/t/p/w1280/9sThx5Ajdy1aBJSppQDbTkmANlA.jpg"
       },
-      "Elvis Presley": {
-        "id": 21457,
-        "character": "Self (archive footage) (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/psf1wJUw48ALsfV3tN31FX0mDW5.jpg"
-      },
       "Bianca Wallace": {
         "id": 3043226,
         "character": "Script Supervisor (uncredited)",
@@ -9643,7 +9638,7 @@
       "Holly-Rose Clegg": {
         "id": 3506082,
         "character": "London Dinner Guest",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/uWFPkkTkMsFXaggN8chmJz6ox2Q.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cDJ8Ssn0Ylh74TVPsOAJ7QV0OAo.jpg"
       },
       "Kalvin Winson": {
         "id": 2033681,
@@ -14889,7 +14884,7 @@
       "Dylan McDermott": {
         "id": 32597,
         "character": "Will Hodges",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3i69RNLuL7KOD9pCmHQYruhcOdn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/gy0E3G6LRj699mORtOs4o0zCDfW.jpg"
       },
       "Judith Chapman": {
         "id": 140198,
@@ -15309,7 +15304,7 @@
     "released": "2025-06-20",
     "duration": 96,
     "imdb_id": "tt14205554",
-    "vote_average": "7.9",
+    "vote_average": "8",
     "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
     "genres": ["Fantasy", "Music", "Comedy", "Animation"],
     "imdb_score": "7.4/10",
@@ -17148,86 +17143,6 @@
         "id": 3331781,
         "character": "Additional Voices (voice)",
         "profile_path": "https://image.tmdb.org/t/p/w1280/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg"
-      },
-      "Alberto Vannini": {
-        "id": 4839466,
-        "character": "Luca Paguro (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg"
-      },
-      "Luca Tesei": {
-        "id": 5266259,
-        "character": "Alberto Scorfano (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg"
-      },
-      "Sara Ciocca": {
-        "id": 2328786,
-        "character": "Giulia Marcovaldo (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yT6yL7m7bMddgS0XYDPMl7Uiwrf.jpg"
-      },
-      "Ilaria Stagni": {
-        "id": 2086803,
-        "character": "Daniela Paguro (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/e7ffTn40zv7cCYzjaeggfxNvOit.jpg"
-      },
-      "Massimo Corvo": {
-        "id": 1888077,
-        "character": "Massimo Marcovaldo (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yIs4TMWAQSt4ZN8fyRMbLRGGVTi.jpg"
-      },
-      "Luca Argentero": {
-        "id": 88469,
-        "character": "Lorenzo Paguro (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/m0vXuiMCBxSmDOfYuM1oFGI4qrv.jpg"
-      },
-      "Ludovica Modugno": {
-        "id": 92095,
-        "character": "Nonna Paguro (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9B3lao5O0OOI9eFFSi2CuJsh3yz.jpg"
-      },
-      "Ezzedine Ben Nekissa": {
-        "id": 4186865,
-        "character": "Ciccio (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg"
-      },
-      "Paolo Marchese": {
-        "id": 1972694,
-        "character": "Zio Ugo (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/sigqnrGJcmueEUbDwmxEvggizkT.jpg"
-      },
-      "Fabio Fazio": {
-        "id": 1252881,
-        "character": "Don Eugenio (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/7stygKOt2MBtGOGiH0sZxLPBuq9.jpg"
-      },
-      "Orietta Berti": {
-        "id": 584235,
-        "character": "Concetta Aragosta (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/zVcXePJbobouXonQw3doeT0lRIb.jpg"
-      },
-      "Luciana Littizzetto": {
-        "id": 78674,
-        "character": "Pinuccia Aragosta (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5ImXcQfARJUUp6dSP8kBiuKIOKr.jpg"
-      },
-      "Micaela Incitti": {
-        "id": 3928623,
-        "character": "Maggiore (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dthBkPcjY61O5l9rEgJKQAGuSid.jpg"
-      },
-      "Michele Botrugno": {
-        "id": 1883940,
-        "character": "Giocatore di carte (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pn1bnzbWa0rGLWAwJjUKpegLbXB.jpg"
-      },
-      "Alberto Surace": {
-        "id": 6551408,
-        "character": "Pescatore arrabbiato (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg"
-      },
-      "Luca Josi": {
-        "id": 6551411,
-        "character": "Sig. Branzino (voice - IT)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg"
       }
     }
   },
@@ -17697,7 +17612,7 @@
     "released": "2025-12-19",
     "duration": 150,
     "imdb_id": "tt32916440",
-    "vote_average": "7.4",
+    "vote_average": "7.3",
     "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
     "genres": ["Drama", "Thriller"],
     "imdb_score": "7.5/10",
@@ -19568,7 +19483,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -31576,7 +31491,7 @@
     "meta_score": "83/100",
     "platforms": ["BBC iPlayer", "Netflix"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png"],
-    "director": ["Merlin Crossingham", "Nick Park"],
+    "director": ["Nick Park", "Merlin Crossingham"],
     "cast": {
       "Ben Whitehead": {
         "id": 127155,
