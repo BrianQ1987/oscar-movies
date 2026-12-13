@@ -2834,7 +2834,7 @@
       "America Ferrera": {
         "id": 59174,
         "character": "Gloria",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
       },
       "Ariana Greenblatt": {
         "id": 1767250,
@@ -8798,7 +8798,7 @@
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
+    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -15613,8 +15613,8 @@
     "imdb_score": "7.1/10",
     "rt_score": "90%",
     "meta_score": "90/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Paul Thomas Anderson",
     "cast": {
       "Alana Haim": {
@@ -17329,7 +17329,7 @@
       "Yesenia Ayala": {
         "id": 2647018,
         "character": "NYC Pedestrian Woman Dancer",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/nvBsf3kdGc1DW7EGdovLHhEOWQ4.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/kxj7rMco6RNYsVcNwuGAIlfWu64.jpg"
       },
       "Skye Mattox": {
         "id": 3570551,
@@ -17419,7 +17419,7 @@
       "Alexa Swinton": {
         "id": 2380384,
         "character": "Nina Bernstein",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1PPKZqXddkxu8q6XEHGAddOkdck.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/tSmHfRNqZNqBGH1FD43C1SYL3W4.jpg"
       },
       "Mike Mitarotondo": {
         "id": 4479664,
@@ -17612,7 +17612,7 @@
     "released": "2025-12-19",
     "duration": 150,
     "imdb_id": "tt32916440",
-    "vote_average": "7.3",
+    "vote_average": "7.4",
     "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
     "genres": ["Drama", "Thriller"],
     "imdb_score": "7.5/10",
@@ -19483,7 +19483,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19671,7 +19671,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
+    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -20517,7 +20517,7 @@
       "Dane DeHaan": {
         "id": 122889,
         "character": "Kenneth Nichols",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/uwl0WKqHj6ahsriOEPLks84T70j.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vZ7ix8UeRYgepFPFc4FIVKDLKDX.jpg"
       },
       "Alden Ehrenreich": {
         "id": 71375,
@@ -21417,8 +21417,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "92%",
     "meta_score": "88/100",
-    "platforms": ["Disney Plus", "Channel 4"],
-    "logo_paths": ["/5eZ872CghnHFLB1j8grszbrx0dx.png", "/kMT8p43W3BsXBe9mqCIPDNepser.png"],
+    "platforms": "Disney Plus",
+    "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
     "director": "Yorgos Lanthimos",
     "cast": {
       "Emma Stone": {
@@ -23653,7 +23653,7 @@
     "watched": true,
     "nominated": 2026,
     "categories": ["Best Picture", "Best Director", "Best Actress", "Best Supporting Actor", "Best Supporting Actress", "Best International Feature Film", "Best Original Screenplay"],
-    "poster_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
     "title": "Sentimental Value",
     "released": "2025-08-20",
     "duration": 133,
@@ -23736,77 +23736,77 @@
       "Vilde Søyland": {
         "id": 5469222,
         "character": "Karin Borg",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Sigrid Lorentzen Abelsnes": {
         "id": 5976397,
         "character": "Karin Irgens (Child)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Mari Strand Ferstad": {
         "id": 2188889,
         "character": "Edith Irgens",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Eiril Tormodsdatter Solberg": {
         "id": 5976402,
         "character": "Edith Irgens (Child)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Julia Küster": {
         "id": 5469223,
         "character": "Lillian",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Olivia Thompson": {
         "id": 5976408,
         "character": "Nora Borg (Pre-teen)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Iben Policer Havnevik": {
         "id": 5976414,
         "character": "Nora Borg (Child)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Irma Trier": {
         "id": 5976416,
         "character": "Nora Borg (Child)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Ibi Trier": {
         "id": 5976422,
         "character": "Nora Borg (Baby)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Knut Rørtveit": {
         "id": 5976429,
         "character": "Gustav Borg (Young Adult)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Nicholas Bergh": {
         "id": 5976434,
         "character": "Gustav Borg (Young Adult)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Aasmund Almdahl": {
         "id": 5976442,
         "character": "Gustav Borg (Teenager)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Emmet Øverland Crompton": {
         "id": 5976444,
         "character": "Gustav Borg (Child)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Ida Atlanta Kyllingmark Giertsen": {
         "id": 5976445,
         "character": "Agnes Borg (Pre-teen)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Julie Østhagen": {
         "id": 5976446,
         "character": "Agnes Borg (Child)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Ingunn Beate Øyen": {
         "id": 145776,
@@ -23821,7 +23821,7 @@
       "Tuva Skorpen Nielsen": {
         "id": 5976447,
         "character": "Kamilla",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Gard Løkke": {
         "id": 1971741,
@@ -23831,7 +23831,7 @@
       "Per Miljeteig": {
         "id": 5976451,
         "character": "Man at Funeral",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Amalie Ibsen Jensen": {
         "id": 2186231,
@@ -23841,17 +23841,17 @@
       "Håkon Mathias Vassvik": {
         "id": 1480413,
         "character": "Sound Technician (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Yngvar Nielsen Skuland": {
         "id": 4781306,
         "character": "Scene Technician (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Torunn Meyer": {
         "id": 4243748,
         "character": "Costume Technician (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Kristine Utne Stiberg": {
         "id": 3374457,
@@ -23861,7 +23861,7 @@
       "Hooman Sharifi": {
         "id": 5976456,
         "character": "Director (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Stine Fevik": {
         "id": 3685982,
@@ -23876,7 +23876,7 @@
       "Vetle Bergan": {
         "id": 2532668,
         "character": "Actor Ensemble (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Olav Waastad": {
         "id": 1823346,
@@ -23906,12 +23906,12 @@
       "Torbjørn Davidsen": {
         "id": 2056992,
         "character": "Actor Ensemble (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Per Bogstad Gulliksen": {
         "id": 2507188,
         "character": "Actor Ensemble (Theatre)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Lazare Gousseau": {
         "id": 1576306,
@@ -23926,17 +23926,17 @@
       "Camille Constantin Da Silva": {
         "id": 5469228,
         "character": "Nathalie's Assistant",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Rémi Alexandre": {
         "id": 3607010,
         "character": "Rachel's Bodyguard",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Vincent Le Prêtre": {
         "id": 5469238,
         "character": "French Waiter",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Jonas Jacobsen": {
         "id": 5375135,
@@ -23951,7 +23951,7 @@
       "Mikkel Knutsen Bjaadal": {
         "id": 5469226,
         "character": "Dark Haired Boy ('Anna')",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Ingrid Jørgensen Dragland": {
         "id": 222734,
@@ -23971,52 +23971,52 @@
       "Gunnar Strand": {
         "id": 5640344,
         "character": "Archivist",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Mone Mikkelsen": {
         "id": 1887969,
         "character": "Archivist",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Mona Huang Høivik": {
         "id": 2931040,
         "character": "Waitress",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Sacha Slengesol Balgobin": {
         "id": 5469225,
         "character": "Nurse",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Haakon Norum Albech": {
         "id": 5469224,
         "character": "Lennart Borg",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Erling Eggen": {
         "id": 5469229,
         "character": "Edvard Irgens",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Kirsten Kvalø": {
         "id": 5469237,
         "character": "Signe Irgens",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Elin Vidovic": {
         "id": 5976482,
         "character": "Young Karin's Friend",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Live Frøysnes": {
         "id": 5469231,
         "character": "Young Karin's Friend",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Tord Moberg": {
         "id": 2598891,
         "character": "Carpenter",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Bente Børsum": {
         "id": 579468,
@@ -25871,7 +25871,7 @@
     "imdb_score": "8.5/10",
     "rt_score": "95%",
     "meta_score": "86/100",
-    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
+    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -31105,7 +31105,7 @@
       "Maitreyi Ramakrishnan": {
         "id": 2602879,
         "character": "Priya (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dkhYjeCU5ByYKxAr2wtXz20vb60.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
       },
       "Orion Lee": {
         "id": 1333452,
@@ -31190,7 +31190,7 @@
       "Anne-Marie": {
         "id": 2240445,
         "character": "Lauren (voice) (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/nGNNNar0WjC3hbjexm7sRNbCffl.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/nxnk1glc9lHAjOoKI7rToGaInvQ.jpg"
       },
       "Evan Agos": {
         "id": 2009801,
@@ -32012,7 +32012,7 @@
       "Yesenia Ayala": {
         "id": 2647018,
         "character": "Clary",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/nvBsf3kdGc1DW7EGdovLHhEOWQ4.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/yfz3IUoYYSY32tkb97HlUBGFsnh.jpg"
       },
       "Gabriela M. Soto": {
         "id": 3570534,
@@ -32566,7 +32566,7 @@
       "Jeff Goldblum": {
         "id": 4785,
         "character": "The Wonderful Wizard of Oz",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/kcyEPgYtBP5Pm6LLeLGfXKjYovL.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ceSmXnD0FUSTaq2WIrnZu9caL0t.jpg"
       },
       "Peter Dinklage": {
         "id": 22970,
