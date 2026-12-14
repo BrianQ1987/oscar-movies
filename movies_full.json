@@ -1691,7 +1691,7 @@
     "imdb_id": "tt14883538",
     "vote_average": "7.5",
     "overview": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
-    "genres": ["Adventure", "Animation", "Family", "Science Fiction"],
+    "genres": ["Animation", "Adventure", "Family", "Science Fiction"],
     "imdb_score": "7.2/10",
     "rt_score": "93%",
     "meta_score": "72/100",
@@ -2709,8 +2709,8 @@
     "imdb_score": "7.6/10",
     "rt_score": "96%",
     "meta_score": "87/100",
-    "platforms": "Disney Plus",
-    "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+    "platforms": ["Disney Plus", "Channel 4"],
+    "logo_paths": ["/5eZ872CghnHFLB1j8grszbrx0dx.png", "/kMT8p43W3BsXBe9mqCIPDNepser.png"],
     "director": "Martin McDonagh",
     "cast": {
       "Colin Farrell": {
@@ -2824,12 +2824,12 @@
       "Margot Robbie": {
         "id": 234352,
         "character": "Barbie",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/jWzN6U6gHkOSkuXfzS3P8dteJDo.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/rvkpaosyMm5tyVIs7mkmBNT0xx2.jpg"
       },
       "Ryan Gosling": {
         "id": 30614,
         "character": "Ken",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/j8q84qWxDTRagA5S0O05Kjczrsh.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
       },
       "America Ferrera": {
         "id": 59174,
@@ -5521,11 +5521,6 @@
         "id": 2903584,
         "character": "Receptionist",
         "profile_path": "https://image.tmdb.org/t/p/w1280/au4EJPGM4twidKKSAc7Z8s02a0t.jpg"
-      },
-      "Zalán Döbör-Hodászi": {
-        "id": 3670788,
-        "character": "Drunk Guy",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/T3NZzLgikJOFdSv6FIiHmgNesx.jpg"
       }
     }
   },
@@ -6528,7 +6523,7 @@
       "James Austin Johnson": {
         "id": 1756597,
         "character": "Gerdes M.C.",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/g9y0aABiKtB1FOIKmklDlgRpDof.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cLflkCIg1ZbfZLbIltNWk4izrhT.jpg"
       },
       "David Alan Basche": {
         "id": 59690,
@@ -8798,7 +8793,7 @@
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
+    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -10765,7 +10760,7 @@
       "Tiësto": {
         "id": 74090,
         "character": "Tiësto",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/fT2nGGIxNqInan59kMfiP1Z9Pze.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/aFBqoHkI38ayQUX1o3owJTeaqDH.jpg"
       },
       "Elena Rivers": {
         "id": 4518402,
@@ -13362,7 +13357,7 @@
       "James Austin Johnson": {
         "id": 1756597,
         "character": "Pouchy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/g9y0aABiKtB1FOIKmklDlgRpDof.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cLflkCIg1ZbfZLbIltNWk4izrhT.jpg"
       },
       "Yong Yea": {
         "id": 3602293,
@@ -15039,7 +15034,7 @@
       "Eman Esfandi": {
         "id": 2243207,
         "character": "Barry",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/lrDfNC81vTkFW9WApEDiC1euHZn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qC7GMBvuMMGOrs2ahcROsdmkkz1.jpg"
       },
       "Jessica Wacnik": {
         "id": 3318600,
@@ -15304,7 +15299,7 @@
     "released": "2025-06-20",
     "duration": 96,
     "imdb_id": "tt14205554",
-    "vote_average": "8",
+    "vote_average": "7.9",
     "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
     "genres": ["Fantasy", "Music", "Comedy", "Animation"],
     "imdb_score": "7.4/10",
@@ -16741,7 +16736,7 @@
       "Patsy Ferran": {
         "id": 1600085,
         "character": "Fiona",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/m2twb29so7T5cW5IVs611FhQkZl.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1GnM9R90XUsENcY0IEZOUryeS13.jpg"
       },
       "Michael Cochrane": {
         "id": 30037,
@@ -19483,7 +19478,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19671,7 +19666,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
+    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -25951,7 +25946,7 @@
       "Andy Samberg": {
         "id": 62861,
         "character": "Ben Reilly (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/jMXU5oG3i93SH1yhkpbBGskFiJl.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1IMFL7zYX793TsKOeGbIrlB0uiZ.jpg"
       },
       "Jack Quaid": {
         "id": 1030513,
@@ -29728,7 +29723,7 @@
       "Lewis Pullman": {
         "id": 1700685,
         "character": "Lt. Robert 'Bob' Floyd",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/47aEHJ8sgisX0dbczkZ4KztDBsz.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
       },
       "Jay Ellis": {
         "id": 151680,
@@ -35434,7 +35429,7 @@
       "Andy Samberg": {
         "id": 62861,
         "character": "Pawbert Lynxley (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/jMXU5oG3i93SH1yhkpbBGskFiJl.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1IMFL7zYX793TsKOeGbIrlB0uiZ.jpg"
       },
       "David Strathairn": {
         "id": 11064,
