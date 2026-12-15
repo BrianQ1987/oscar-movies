@@ -783,7 +783,7 @@
       "Saadia Bentaïeb": {
         "id": 1613123,
         "character": "Maître Nour Boudaoud",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vimA8mwaILWjtvfX6fDXuQQ56Dn.jpg"
       },
       "Camille Rutherford": {
         "id": 1033745,
@@ -7829,7 +7829,7 @@
         "profile_path": "https://image.tmdb.org/t/p/w1280/5C3BKyXtqejepVOVIz6bwRHoEYa.jpg"
       },
       "Faisal Anwar": {
-        "id": 3273186,
+        "id": 6741877,
         "character": "",
         "profile_path": "https://image.tmdb.org/t/p/w1280/znXps7wPyYq8UDCfeyO2vfEIeRS.jpg"
       },
@@ -9805,7 +9805,7 @@
       "Jess Darrow": {
         "id": 2489411,
         "character": "Luisa (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/rJojc1ZUasEnUxSk7lL42RxyQbP.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/u5BA2uhERyz6cySbp2FNYBAZ2SK.jpg"
       },
       "Angie Cepeda": {
         "id": 120557,
@@ -13610,7 +13610,7 @@
     "released": "2025-10-01",
     "duration": 103,
     "imdb_id": "tt36491653",
-    "vote_average": "7.2",
+    "vote_average": "7.1",
     "overview": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
     "genres": ["Drama", "Thriller", "Crime", "Mystery"],
     "imdb_score": "7.4/10",
@@ -15307,7 +15307,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Chris Appelhans", "Maggie Kang"],
+    "director": ["Maggie Kang", "Chris Appelhans"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -19478,7 +19478,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -19666,7 +19666,7 @@
     "meta_score": "63/100",
     "platforms": ["Netflix", "Plex"],
     "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
-    "director": ["Jimmy Chin", "Elizabeth Chai Vasarhelyi"],
+    "director": ["Elizabeth Chai Vasarhelyi", "Jimmy Chin"],
     "cast": {
       "Annette Bening": {
         "id": 516,
@@ -23285,7 +23285,7 @@
       "Geane Albuquerque": {
         "id": 1782599,
         "character": "Elisângela",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/2pT4r1t6KdWoe3QkQnZIcZmm2o1.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ljDgi3X1KKIs7vww3AAokazebzx.jpg"
       },
       "Isadora Ruppert": {
         "id": 3466387,
@@ -24134,7 +24134,7 @@
       "Jeff Book": {
         "id": 5148716,
         "character": "Berger's Father",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/s50AbvvwhdF6bK5vS3SeOeni9Dd.jpg"
       },
       "Robert Porter Templeton": {
         "id": 2425318,
@@ -24453,7 +24453,7 @@
       "Jack O'Connell": {
         "id": 85065,
         "character": "Remmick",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
       },
       "Wunmi Mosaku": {
         "id": 134774,
@@ -25866,7 +25866,7 @@
     "imdb_score": "8.5/10",
     "rt_score": "95%",
     "meta_score": "86/100",
-    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
+    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
