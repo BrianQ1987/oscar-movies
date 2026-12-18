@@ -16,8 +16,8 @@
     "imdb_score": "7.6/10",
     "rt_score": "96%",
     "meta_score": "95/100",
-    "platforms": ["BBC iPlayer", "Netflix", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "Netflix", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Charlotte Wells",
     "cast": {
       "Paul Mescal": {
@@ -3702,7 +3702,7 @@
       "Nicole Kidman": {
         "id": 2227,
         "character": "Lucille Ball",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/zR2319gcYHvCJTVQahxnSPfWEBN.jpg"
       },
       "Javier Bardem": {
         "id": 3810,
@@ -4038,8 +4038,8 @@
     "imdb_score": "7.2/10",
     "rt_score": "86%",
     "meta_score": "75/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Kenneth Branagh",
     "cast": {
       "Jude Hill": {
@@ -6433,7 +6433,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Bob Dylan",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Edward Norton": {
         "id": 819,
@@ -6448,7 +6448,7 @@
       "Monica Barbaro": {
         "id": 1525043,
         "character": "Joan Baez",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5vwytS9o5t8EINBGOGx677iowQi.jpg"
       },
       "Scoot McNairy": {
         "id": 59233,
@@ -7103,7 +7103,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Yule",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Ron Perlman": {
         "id": 2372,
@@ -15307,7 +15307,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Maggie Kang", "Chris Appelhans"],
+    "director": ["Chris Appelhans", "Maggie Kang"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -17500,8 +17500,8 @@
     "imdb_score": "7.6/10",
     "rt_score": "98%",
     "meta_score": "80/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Dean Fleischer Camp",
     "cast": {
       "Jenny Slate": {
@@ -19478,7 +19478,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Troy Quane", "Nick Bruno"],
+    "director": ["Nick Bruno", "Troy Quane"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -21026,8 +21026,8 @@
     "imdb_score": "7.8/10",
     "rt_score": "95%",
     "meta_score": "94/100",
-    "platforms": "BBC iPlayer",
-    "logo_paths": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+    "platforms": ["BBC iPlayer", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Celine Song",
     "cast": {
       "Greta Lee": {
@@ -22290,7 +22290,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Don Hall", "Carlos López Estrada"],
+    "director": ["Carlos López Estrada", "Don Hall"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
@@ -22420,7 +22420,7 @@
     "watched": true,
     "nominated": 2025,
     "categories": ["Best Supporting Actor", "Best Original Screenplay"],
-    "poster_path": "https://image.tmdb.org/t/p/w1280/yaTFjMNh8D78dDHrglivOTv5YOx.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/w1280/67xRIXm5TxXRT4nV2V4AEJ9yq2d.jpg",
     "title": "A Real Pain",
     "released": "2024-11-01",
     "duration": 90,
@@ -22478,7 +22478,7 @@
       "Banner Eisenberg": {
         "id": 5060357,
         "character": "Abe",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yaTFjMNh8D78dDHrglivOTv5YOx.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/67xRIXm5TxXRT4nV2V4AEJ9yq2d.jpg"
       },
       "Olha Bosova": {
         "id": 3452065,
@@ -22488,7 +22488,7 @@
       "Jakub Gąsowski": {
         "id": 2070761,
         "character": "Receptionist",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yaTFjMNh8D78dDHrglivOTv5YOx.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/67xRIXm5TxXRT4nV2V4AEJ9yq2d.jpg"
       },
       "Piotr Czarniecki": {
         "id": 2309385,
@@ -22498,7 +22498,7 @@
       "Krzysztof Jaszczak": {
         "id": 4525253,
         "character": "Pianist",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yaTFjMNh8D78dDHrglivOTv5YOx.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/67xRIXm5TxXRT4nV2V4AEJ9yq2d.jpg"
       },
       "Marek Kasprzyk": {
         "id": 937309,
@@ -24031,7 +24031,7 @@
     "watched": true,
     "nominated": 2025,
     "categories": "Best Original Screenplay",
-    "poster_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg",
     "title": "September 5",
     "released": "2024-11-07",
     "duration": 94,
@@ -24119,7 +24119,7 @@
       "Leif Eduard Eisenberg": {
         "id": 3293042,
         "character": "Camera Assistant Ben",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Sebastian Jehkul": {
         "id": 2550885,
@@ -24139,37 +24139,37 @@
       "Robert Porter Templeton": {
         "id": 2425318,
         "character": "Director's Assistant",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Stephen Fraser": {
         "id": 5148717,
         "character": "Communicator",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Leon Dragoi": {
         "id": 5148718,
         "character": "Lighting Technician",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Doris Meier": {
         "id": 5148719,
         "character": "Content Assistant",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Mark Ruppel": {
         "id": 5148720,
         "character": "Sound Engineer",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Christine Ulrich": {
         "id": 1180059,
         "character": "Camera Control Technician",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Günther Wernhard": {
         "id": 5148721,
         "character": "Content Manager",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Antje Westermann": {
         "id": 1012300,
@@ -24179,17 +24179,17 @@
       "Harry Waterstone": {
         "id": 5148722,
         "character": "Stage Assistant Larry",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Andreas Honold": {
         "id": 5148723,
         "character": "Stage Runner JJ",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Stefan Mittermaier": {
         "id": 5148724,
         "character": "VTR Tech Chuck",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Miguel Abrantes Ostrowski": {
         "id": 1897928,
@@ -24199,42 +24199,42 @@
       "Kim Hanfland": {
         "id": 5148725,
         "character": "Ulrike Meyfarth",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "David Iselin": {
         "id": 5148726,
         "character": "Mark Spitz",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Nikita Borisov": {
         "id": 5148727,
         "character": "Werner Lampe",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Karolina Gabinger": {
         "id": 5148728,
         "character": "Anneliese Graess",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Robert Glade": {
         "id": 5148730,
         "character": "Hans-Dietrich Genscher",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Immanuel Rahman": {
         "id": 5148731,
         "character": "Terrorist Issa",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Paul Böhme": {
         "id": 5148732,
         "character": "Masked Man / German Athlete",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Brendan Todd": {
         "id": 5148734,
         "character": "American Interviewer",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Dirk Schepanek": {
         "id": 5148735,
@@ -24244,32 +24244,32 @@
       "Saeid Yazdani": {
         "id": 5148736,
         "character": "Mohamed Tarabulsi",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Matthias Schum": {
         "id": 5148737,
         "character": "Jim McKay Double",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Stiev Neubert": {
         "id": 5148738,
         "character": "Tuvia Sokolsky Double",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Rafael Peña": {
         "id": 5148739,
         "character": "Translator Double",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "Jordan Prince": {
         "id": 6698169,
         "character": "On Set Off Speaker",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       },
       "John Figueroa": {
         "id": 6698170,
         "character": "On Set Off Speaker",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/3kcQOLwYKGPwyjiynFsvP8vHvRn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ghPlECtzmbhZ236uxnTfpDAKtAZ.jpg"
       }
     }
   },
@@ -26437,8 +26437,8 @@
     "imdb_score": "7.2/10",
     "rt_score": "89%",
     "meta_score": "78/100",
-    "platforms": ["BBC iPlayer", "Paramount Plus"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/pkx3klJlwW5JdtaulvDx6hDNtch.png"],
+    "platforms": ["BBC iPlayer", "Paramount Plus", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/pkx3klJlwW5JdtaulvDx6hDNtch.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Coralie Fargeat",
     "cast": {
       "Demi Moore": {
@@ -28577,8 +28577,8 @@
     "imdb_score": "7.4/10",
     "rt_score": "95%",
     "meta_score": "82/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "İlker Çatak",
     "cast": {
       "Leonie Benesch": {
@@ -29693,7 +29693,7 @@
       "Miles Teller": {
         "id": 996701,
         "character": "Lt. Bradley 'Rooster' Bradshaw",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
       },
       "Jennifer Connelly": {
         "id": 6161,
@@ -29718,7 +29718,7 @@
       "Monica Barbaro": {
         "id": 1525043,
         "character": "Lt. Natasha 'Phoenix' Trace",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5vwytS9o5t8EINBGOGx677iowQi.jpg"
       },
       "Lewis Pullman": {
         "id": 1700685,
@@ -31484,8 +31484,8 @@
     "imdb_score": "7.5/10",
     "rt_score": "100%",
     "meta_score": "83/100",
-    "platforms": ["BBC iPlayer", "Netflix"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png"],
+    "platforms": ["BBC iPlayer", "Netflix", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": ["Nick Park", "Merlin Crossingham"],
     "cast": {
       "Ben Whitehead": {
