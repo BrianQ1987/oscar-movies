@@ -5134,7 +5134,7 @@
       "Patrick Kennedy": {
         "id": 14432,
         "character": "E.B. 'Andy' White",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/Aj7lwhi4rYfzP5OZJiem5w72re8.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/9XDKu09p1TuGdAaLbisa0Lngcmv.jpg"
       },
       "Jonah Lees": {
         "id": 559627,
@@ -7954,7 +7954,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Paul Atreides",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Rebecca Ferguson": {
         "id": 933238,
@@ -8172,7 +8172,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Paul Atreides",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Zendaya": {
         "id": 505710,
@@ -8793,7 +8793,7 @@
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
+    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -8828,7 +8828,7 @@
       "Young Dylan": {
         "id": 2443561,
         "character": "Bryce (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/1fA7kz4BuFiRDGM9rrPj9Hvc7pK.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/w2BSY2dcXbq3lUCqBOsZZMGoR8U.jpg"
       },
       "Jake T. Getman": {
         "id": 1600724,
@@ -10640,7 +10640,7 @@
       "Simone Ashley": {
         "id": 2223752,
         "character": "Simone Ashley",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/uSwyLJYhZM5Lk0cZSBM7wmLbKXH.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/uL7t73kzhrRLY9ilNze1dYhHfg3.jpg"
       },
       "Ramona Von Pusch": {
         "id": 2177320,
@@ -15608,8 +15608,8 @@
     "imdb_score": "7.1/10",
     "rt_score": "90%",
     "meta_score": "90/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Paul Thomas Anderson",
     "cast": {
       "Alana Haim": {
@@ -17620,7 +17620,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Marty Mauser",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Gwyneth Paltrow": {
         "id": 12052,
@@ -19478,7 +19478,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -22290,7 +22290,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Carlos López Estrada", "Don Hall"],
+    "director": ["Don Hall", "Carlos López Estrada"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
