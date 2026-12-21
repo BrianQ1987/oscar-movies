@@ -753,7 +753,7 @@
       "Sandra Hüller": {
         "id": 7152,
         "character": "Sandra Voyter",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/eytKTAVD9fP8kklbW4dMilbceig.jpg"
       },
       "Swann Arlaud": {
         "id": 145120,
@@ -3675,6 +3675,11 @@
         "id": 6064326,
         "character": "1960 Nurse Barbie (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/w1280/niN84eEYhPVYP55Q2eE6vGXvfft.jpg"
+      },
+      "Cj Pawlikowski": {
+        "id": 6755786,
+        "character": "Additional Voices (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/w1280/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg"
       }
     }
   },
@@ -5124,7 +5129,7 @@
       "Andrew Scott": {
         "id": 125660,
         "character": "Richard Rodgers",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
       },
       "Margaret Qualley": {
         "id": 1392137,
@@ -5465,7 +5470,7 @@
       "Mariann Hermányi": {
         "id": 3270774,
         "character": "Servant",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/yvzk4xb681pwfgtXjeVC7pkkHA8.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/qZU24K45RyJ6H3Ker9Q2tnrrNUb.jpg"
       },
       "Nicholas Wittman": {
         "id": 1700678,
@@ -6443,7 +6448,7 @@
       "Elle Fanning": {
         "id": 18050,
         "character": "Sylvie Russo",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ucC5faqfEYVhoC25M6Hi3znZmab.jpg"
       },
       "Monica Barbaro": {
         "id": 1525043,
@@ -10287,7 +10292,7 @@
       "Andrew Garfield": {
         "id": 37625,
         "character": "Jim Bakker",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
       },
       "Cherry Jones": {
         "id": 1956,
@@ -12306,7 +12311,7 @@
       "Jessie Buckley": {
         "id": 1498158,
         "character": "Agnes",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/uyi0mJEN3a8FzT5Tdpzy35ESACf.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/7iUfpW6pTAwK2dkL47Y2rrNTlRs.jpg"
       },
       "Paul Mescal": {
         "id": 2326151,
@@ -14832,8 +14837,8 @@
     "imdb_score": "7.5/10",
     "rt_score": "90%",
     "meta_score": "76/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Amazon Prime Video", "Plex"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Reinaldo Marcus Green",
     "cast": {
       "Will Smith": {
@@ -15307,7 +15312,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Maggie Kang", "Chris Appelhans"],
+    "director": ["Chris Appelhans", "Maggie Kang"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -15635,7 +15640,7 @@
       "Bradley Cooper": {
         "id": 51329,
         "character": "Jon Peters",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
       },
       "Benny Safdie": {
         "id": 227564,
@@ -17169,7 +17174,7 @@
       "Bradley Cooper": {
         "id": 51329,
         "character": "Leonard Bernstein",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
       },
       "Matt Bomer": {
         "id": 66743,
@@ -19478,7 +19483,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -21419,7 +21424,7 @@
       "Emma Stone": {
         "id": 54693,
         "character": "Bella Baxter",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/t7EYLBMWQiIDtCoOYZjvqXV84S5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cZ8a3QvAnj2cgcgVL6g4XaqPzpL.jpg"
       },
       "Mark Ruffalo": {
         "id": 103,
@@ -26416,7 +26421,7 @@
       "Andrew Garfield": {
         "id": 37625,
         "character": "Peter Parker / Spider-Man (archive footage) (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
       }
     }
   },
@@ -28832,7 +28837,7 @@
       "Andrew Garfield": {
         "id": 37625,
         "character": "Jonathan Larson",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
       },
       "Alexandra Shipp": {
         "id": 1253199,
@@ -35066,7 +35071,7 @@
       "Sandra Hüller": {
         "id": 7152,
         "character": "Hedwig Höss",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/eytKTAVD9fP8kklbW4dMilbceig.jpg"
       },
       "Johann Karthaus": {
         "id": 4072267,
