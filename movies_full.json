@@ -5001,7 +5001,7 @@
       "Chris Moss": {
         "id": 1634331,
         "character": "Diamonds Dancer",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/m95KDtXyiI3A303WVaGGY3MEzyl.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/agk6DxY7gXaEon6ebK1Cg2iSufr.jpg"
       },
       "Cris Cangero": {
         "id": 2331372,
@@ -5154,7 +5154,7 @@
       "Giles Surridge": {
         "id": 4900265,
         "character": "Sven",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/cfpWk87VYklxWm9kdbGU9eBk38k.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/jRgNS9SjAI2KyhGwSA1r4dS4V73.jpg"
       },
       "Cillian Sullivan": {
         "id": 3337044,
@@ -8319,7 +8319,7 @@
         "character": "Fedaykin",
         "profile_path": "https://image.tmdb.org/t/p/w1280/fSsgu5dUOppKaqi2Jq7NX56VvZU.jpg"
       },
-      "Rachid Abbad": {
+      "My Rachid Abbad": {
         "id": 1627984,
         "character": "Fedaykin",
         "profile_path": "https://image.tmdb.org/t/p/w1280/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
@@ -8798,7 +8798,7 @@
     "meta_score": "66/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Madeline Sharafian", "Domee Shi", "Adrian Molina"],
+    "director": ["Domee Shi", "Madeline Sharafian", "Adrian Molina"],
     "cast": {
       "Yonas Kibreab": {
         "id": 2986863,
@@ -15312,7 +15312,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Maggie Kang", "Chris Appelhans"],
+    "director": ["Chris Appelhans", "Maggie Kang"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -19483,7 +19483,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -22295,7 +22295,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Carlos López Estrada", "Don Hall"],
+    "director": ["Don Hall", "Carlos López Estrada"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
@@ -23731,7 +23731,7 @@
       "Ida Marianne Vassbotn Klasson": {
         "id": 1196070,
         "character": "Sissel Borg",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/zBSvHcnQezJCSlr3k6ogg1WNgYt.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg"
       },
       "Vilde Søyland": {
         "id": 5469222,
@@ -25871,7 +25871,7 @@
     "imdb_score": "8.5/10",
     "rt_score": "95%",
     "meta_score": "86/100",
-    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
+    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -31491,7 +31491,7 @@
     "meta_score": "83/100",
     "platforms": ["BBC iPlayer", "Netflix", "BBC iPlayer"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
-    "director": ["Nick Park", "Merlin Crossingham"],
+    "director": ["Merlin Crossingham", "Nick Park"],
     "cast": {
       "Ben Whitehead": {
         "id": 127155,
