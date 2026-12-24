@@ -793,7 +793,7 @@
       "Anne Rotger": {
         "id": 2670733,
         "character": "President of the Court",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/9WBVqqyR1k85HOtFIUpJ8ziAqhq.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/lk7hrQKYrouN1eB8LgGBVmihh7M.jpg"
       },
       "Sophie Fillières": {
         "id": 233491,
@@ -18236,11 +18236,6 @@
         "id": 1448797,
         "character": "Newsreel Photographer (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/w1280/bXw0VUjXAb0OME9yD6XdQA01nLs.jpg"
-      },
-      "Ben Pinkney": {
-        "id": 6760545,
-        "character": "Sperm Cell at Start of Film (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg"
       }
     }
   },
@@ -19488,7 +19483,7 @@
     "meta_score": "75/100",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-    "director": ["Nick Bruno", "Troy Quane"],
+    "director": ["Troy Quane", "Nick Bruno"],
     "cast": {
       "Chloë Grace Moretz": {
         "id": 56734,
@@ -25876,7 +25871,7 @@
     "imdb_score": "8.5/10",
     "rt_score": "95%",
     "meta_score": "86/100",
-    "director": ["Kemp Powers", "Justin K. Thompson", "Joaquim Dos Santos"],
+    "director": ["Justin K. Thompson", "Kemp Powers", "Joaquim Dos Santos"],
     "cast": {
       "Shameik Moore": {
         "id": 587506,
@@ -31496,7 +31491,7 @@
     "meta_score": "83/100",
     "platforms": ["BBC iPlayer", "Netflix", "BBC iPlayer"],
     "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
-    "director": ["Nick Park", "Merlin Crossingham"],
+    "director": ["Merlin Crossingham", "Nick Park"],
     "cast": {
       "Ben Whitehead": {
         "id": 127155,
