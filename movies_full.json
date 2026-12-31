@@ -5716,7 +5716,7 @@
       "Jennifer Lawrence": {
         "id": 72129,
         "character": "Lynsey",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cIPgD3wEI3guK7H1HfcIkY7LtaE.jpg"
       },
       "Brian Tyree Henry": {
         "id": 226366,
@@ -7073,7 +7073,7 @@
       "Jennifer Lawrence": {
         "id": 72129,
         "character": "Kate Dibiasky",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/cIPgD3wEI3guK7H1HfcIkY7LtaE.jpg"
       },
       "Meryl Streep": {
         "id": 5064,
@@ -15314,7 +15314,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
-    "director": ["Maggie Kang", "Chris Appelhans"],
+    "director": ["Chris Appelhans", "Maggie Kang"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
