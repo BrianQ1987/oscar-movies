@@ -6425,7 +6425,7 @@
     "released": "2024-12-25",
     "duration": 141,
     "imdb_id": "tt11563598",
-    "vote_average": "7.1",
+    "vote_average": "7",
     "overview": "New York, early 1960s. Against the backdrop of a vibrant music scene and tumultuous cultural upheaval, an enigmatic 19-year-old from Minnesota arrives in the West Village with his guitar and revolutionary talent, destined to change the course of American music.",
     "genres": ["Drama", "Music"],
     "imdb_score": "7.3/10",
@@ -8182,7 +8182,7 @@
       "Zendaya": {
         "id": 505710,
         "character": "Chani",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
       },
       "Rebecca Ferguson": {
         "id": 933238,
@@ -10537,7 +10537,7 @@
       "Jay Leno": {
         "id": 14991,
         "character": "Self (archive Footage)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/cplpY6q2VFtR7c1gMHM50wPzdU3.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/pyevKQ5ShVW5fxwFBrCCpSAMAfK.jpg"
       },
       "Ronald Reagan": {
         "id": 18802,
@@ -10575,7 +10575,7 @@
       "Brad Pitt": {
         "id": 287,
         "character": "Sonny Hayes",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/aaqbRmiOMSs392Tpkfs3mSW4eKg.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
       },
       "Damson Idris": {
         "id": 1837297,
@@ -14866,7 +14866,7 @@
       "Jon Bernthal": {
         "id": 19498,
         "character": "Rick Macci",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/zvFCCVhUYPXZm3od5scDjcNXNGV.jpg"
       },
       "Mikayla LaShae Bartholomew": {
         "id": 2988968,
@@ -15314,7 +15314,7 @@
     "meta_score": "77/100",
     "platforms": "Netflix",
     "logo_paths": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
-    "director": ["Chris Appelhans", "Maggie Kang"],
+    "director": ["Maggie Kang", "Chris Appelhans"],
     "cast": {
       "Arden Cho": {
         "id": 144279,
@@ -15642,7 +15642,7 @@
       "Bradley Cooper": {
         "id": 51329,
         "character": "Jon Peters",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
       },
       "Benny Safdie": {
         "id": 227564,
@@ -17176,7 +17176,7 @@
       "Bradley Cooper": {
         "id": 51329,
         "character": "Leonard Bernstein",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
       },
       "Matt Bomer": {
         "id": 66743,
@@ -17614,7 +17614,7 @@
     "released": "2025-12-19",
     "duration": 150,
     "imdb_id": "tt32916440",
-    "vote_average": "7.4",
+    "vote_average": "7.3",
     "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
     "genres": ["Drama", "Thriller"],
     "imdb_score": "7.5/10",
@@ -18227,7 +18227,7 @@
       "Robert Pattinson": {
         "id": 11288,
         "character": "British Open Semifinals Commentator (voice) (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
       },
       "Joél Isaac": {
         "id": 3441042,
@@ -19190,14 +19190,14 @@
     "imdb_score": "7.0/10",
     "rt_score": "80%",
     "meta_score": "70/100",
-    "platforms": ["Disney Plus", "Plex"],
-    "logo_paths": ["/iLCmLLMD70OxdD9URgc9pHUpwV.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Amazon Prime Video", "Disney Plus", "Plex"],
+    "logo_paths": ["/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Guillermo del Toro",
     "cast": {
       "Bradley Cooper": {
         "id": 51329,
         "character": "Stanton Carlisle",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
       },
       "Cate Blanchett": {
         "id": 112,
@@ -19237,7 +19237,7 @@
       "David Strathairn": {
         "id": 11064,
         "character": "Pete",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1X48GpdCIa6aNgrzxLOPurhGPVt.jpg"
       },
       "Mark Povinelli": {
         "id": 154785,
@@ -21417,8 +21417,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "92%",
     "meta_score": "88/100",
-    "platforms": "Disney Plus",
-    "logo_paths": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+    "platforms": ["Disney Plus", "Channel 4"],
+    "logo_paths": ["/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/tlAJajCYhC6vXXj7rpGAawVRoEc.png"],
     "director": "Yorgos Lanthimos",
     "cast": {
       "Emma Stone": {
@@ -22295,7 +22295,7 @@
     "meta_score": "74/100",
     "platforms": "Disney Plus",
     "logo_paths": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
-    "director": ["Carlos López Estrada", "Don Hall"],
+    "director": ["Don Hall", "Carlos López Estrada"],
     "cast": {
       "Kelly Marie Tran": {
         "id": 1663195,
@@ -34828,8 +34828,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "96%",
     "meta_score": "91/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Channel 4", "Plex"],
+    "logo_paths": ["/tlAJajCYhC6vXXj7rpGAawVRoEc.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Joachim Trier",
     "cast": {
       "Renate Reinsve": {
@@ -35439,7 +35439,7 @@
       "David Strathairn": {
         "id": 11064,
         "character": "Milton Lynxley (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/w1280/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/w1280/1X48GpdCIa6aNgrzxLOPurhGPVt.jpg"
       },
       "Idris Elba": {
         "id": 17605,
